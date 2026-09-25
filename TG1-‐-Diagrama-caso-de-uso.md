@@ -1,3 +1,9 @@
+# Diagrama caso de uso
+![Diagrama] (
+
+
+
+
 # Especificação de Caso de Uso - UC_Buscar - Buscar usuário
 
 ## Código / Nome do Caso de Uso
