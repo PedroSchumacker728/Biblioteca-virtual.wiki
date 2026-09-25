@@ -1,5 +1,5 @@
 # Diagrama caso de uso
-raw.githubusercontent.com/.../Diagrama.drawio.png
+![Diagran](https://github.com/PedroSchumacker728/Trabalho-Engenharia-de-Software/blob/main/Diagrama.drawio.png?raw=true)
 
 
 
