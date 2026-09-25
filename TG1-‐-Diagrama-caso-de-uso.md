@@ -1,5 +1,5 @@
 # Diagrama caso de uso
-![Diagrama](Diagrama.drawio.png)
+raw.githubusercontent.com/.../Diagrama.drawio.png
 
 
 
