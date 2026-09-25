@@ -1,5 +1,5 @@
 # Diagrama caso de uso
-![Diagrama] (Diagrama.drawio.png)
+![Diagrama](Diagrama.drawio.png)
 
 
 
