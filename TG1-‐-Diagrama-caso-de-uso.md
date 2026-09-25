@@ -50,6 +50,8 @@
 
 ---
 
+# Especificação de Caso de Uso - UC_Editar - Editar usuário
+
 ## Código / Nome do Caso de Uso
 
 | Código / Nome do Caso de Uso | UC_Editar |
