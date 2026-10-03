@@ -26,32 +26,22 @@
 | | 8. Atualiza os dados do usuário no sistema. |
 | | 9. Exibe uma mensagem informando que o usuário foi atualizado com sucesso. |
 
-## Fluxos Alternativos
-
-**A1 - Cancelamento da edição (passo 5)**
-O gerente de sistema cancela a edição. Nenhuma alteração é salva e o caso de uso é encerrado.
-
-**A2 - Alteração de perfil ou permissão (passo 5)**
-O gerente de sistema altera o perfil ou a permissão do usuário. O fluxo segue no passo 6.
-
-**A3 - Busca por outro critério (passo 3)**
-O gerente de sistema busca o usuário por outro critério (nome, e-mail, matrícula etc.). O fluxo segue no passo 4.
-
-**A4 - Mais de um usuário encontrado (passo 4)**
-O sistema exibe a lista de usuários encontrados e o gerente de sistema seleciona o usuário que deseja editar. O fluxo segue no passo 5.
-
-## Fluxos de Exceção
-
-**E1 - Usuário não encontrado (passo 4)**
-O sistema informa que o usuário não foi encontrado e permite uma nova busca (retorna ao passo 2).
-
-**E2 - Dados inválidos ou obrigatórios em branco (passo 7)**
-O sistema indica os campos com erro e retorna ao passo 5.
-
-**E3 - Conflito com outro usuário cadastrado (passo 7)**
-Os novos dados (e-mail ou matrícula, por exemplo) já pertencem a outro usuário. O sistema informa o conflito e retorna ao passo 5.
-
-**E4 - Falha ao gravar no banco de dados (passo 8)**
-O sistema informa o erro, mantém os dados anteriores e encerra o caso de uso.
-
 ---
+
+## Fluxo Alternativo
+
+**A1 - Mais de um usuário encontrado (passo 4)**
+
+1. O sistema realiza a busca e encontra mais de um usuário que corresponde aos dados informados.
+2. O sistema exibe a lista de usuários encontrados para seleção.
+3. O gerente de sistema seleciona o usuário que deseja editar.
+4. O sistema exibe os dados do usuário selecionado e o fluxo segue no passo 5 do fluxo principal.
+
+## Fluxo de Exceção
+
+**E1 - Dados inválidos ou obrigatórios em branco (passo 7)**
+
+1. O sistema valida as informações fornecidas e identifica campos obrigatórios em branco ou com valores inválidos (por exemplo, e-mail mal formatado).
+2. O sistema exibe uma mensagem de erro indicando quais campos precisam ser corrigidos, mantendo os dados já preenchidos.
+3. O gerente de sistema corrige os campos indicados ou opta por cancelar a edição.
+4. Se corrigir, o sistema retorna ao passo 6 do fluxo principal (confirmação da edição) e valida novamente. Se cancelar, o caso de uso é encerrado e nenhuma alteração é salva.
