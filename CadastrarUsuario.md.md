@@ -4,7 +4,7 @@
 
 | **Código / Nome do Caso de Uso** | UC_Cadastrar - Cadastrar usuário |
 |---|---|
-| **Autor** | [Nome do Aluno] |
+| **Autor** | Pedro Schumacker |
 | **Ator Principal** | Gerente de Sistema |
 | **Resumo** | Neste caso de uso, o gerente de sistema cadastra um usuário no sistema. |
 | **Pré-condições** | O gerente de sistema está autenticado no sistema e possui os dados do usuário a ser cadastrado. |
@@ -25,28 +25,22 @@
 | | 7. Registra o usuário no sistema. |
 | | 8. Exibe uma mensagem informando que o usuário foi cadastrado com sucesso. |
 
-## Fluxos Alternativos
+## Fluxo Alternativo
 
-**A1 - Cancelamento do cadastro (passo 6)**
-O gerente de sistema cancela o cadastro na tela de confirmação. Nenhum dado é salvo e o caso de uso é encerrado.
+**A1 - Correção dos dados antes de confirmar (passo 6)**
 
-**A2 - Correção dos dados (passo 6)**
-O gerente de sistema opta por corrigir os dados e o fluxo retorna ao passo 3.
+1. O gerente de sistema, ao visualizar os dados na tela de confirmação, percebe um erro e opta por corrigir as informações.
+2. O sistema retorna ao formulário de cadastro mantendo os dados já preenchidos.
+3. O gerente de sistema altera os campos que deseja corrigir e solicita novamente o cadastro.
+4. O sistema retorna ao passo 4 do fluxo principal e valida os dados corrigidos.
 
-**A3 - Definição do perfil do usuário (passo 3)**
-O gerente de sistema define o perfil do usuário (leitor, bibliotecário etc.) junto com os demais dados. O fluxo segue no passo 4.
-
-## Fluxos de Exceção
+## Fluxo de Exceção
 
 **E1 - Usuário já cadastrado (passo 4)**
-O sistema informa que o usuário já existe e retorna ao passo 3 ou encerra o caso de uso.
 
-**E2 - Dados obrigatórios em branco ou inválidos (passo 4)**
-O sistema indica os campos com erro (por exemplo, e-mail mal formatado) e retorna ao passo 3.
-
-**E3 - Falha ao gravar no banco de dados (passo 7)**
-O sistema informa o erro, nenhum cadastro é realizado e o caso de uso é encerrado.
-
-# Especificação de Caso de Uso - UC_Editar - Editar usuário
+1. O sistema valida os dados e identifica que já existe um usuário cadastrado com o mesmo identificador (e-mail, CPF ou matrícula).
+2. O sistema exibe a mensagem "Usuário já cadastrado" e apresenta os dados do usuário existente.
+3. O gerente de sistema opta por informar outros dados ou cancelar o cadastro.
+4. Se optar por informar outros dados, o sistema retorna ao passo 3 do fluxo principal. Se optar por cancelar, o caso de uso é encerrado sem registrar nenhum usuário.
 
 ---
