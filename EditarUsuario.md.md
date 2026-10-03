@@ -4,7 +4,7 @@
 
 | **Código / Nome do Caso de Uso** | UC_Editar - Editar usuário |
 |---|---|
-| **Autor** | [Nome do Aluno] |
+| **Autor** | Gabriel Alonso |
 | **Ator Principal** | Gerente de Sistema |
 | **Resumo** | Neste caso de uso, o gerente de sistema edita os dados de um usuário cadastrado no sistema. |
 | **Pré-condições** | O gerente de sistema está autenticado no sistema e o usuário a ser editado está cadastrado. |
