@@ -4,7 +4,7 @@
 
 | **Código / Nome do Caso de Uso** | UC_Buscar - Buscar usuário |
 |---|---|
-| **Autor** | Pedro Schumacker |
+| **Autor** | Italo Ronsini |
 | **Ator Principal** | Gerente de Sistema |
 | **Resumo** | Neste caso de uso, o gerente de sistema busca um usuário dentro do sistema. |
 | **Pré-condições** | O gerente de sistema está autenticado no sistema e possui ao menos um dado do usuário a ser buscado. |
