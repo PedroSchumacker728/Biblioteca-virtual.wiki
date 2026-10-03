@@ -24,23 +24,20 @@
 | 6. Seleciona o usuário que deseja consultar. | |
 | | 7. Apresenta os dados do usuário selecionado. |
 
-## Fluxos Alternativos
+## Fluxo Alternativo
 
-**A1 - Busca por outro critério ou por mais de um critério (passo 3)**
-O gerente de sistema informa outro critério (nome, e-mail, matrícula etc.) ou combina mais de um. O fluxo segue no passo 4.
+**A1 - Nova busca sem selecionar usuário (passo 6)**
 
-**A2 - Cancelamento ou nova busca (passo 6)**
-O gerente de sistema cancela a busca ou realiza uma nova busca sem selecionar nenhum usuário. O sistema retorna ao passo 2 ou encerra o caso de uso.
+1. O gerente de sistema, ao visualizar a lista de resultados, decide não selecionar nenhum usuário e solicita uma nova busca.
+2. O sistema descarta os resultados anteriores e apresenta novamente os campos disponíveis para a busca.
+3. O gerente de sistema informa novos dados (outro critério ou uma combinação de critérios) para localizar o usuário.
+4. O sistema retorna ao passo 4 do fluxo principal e realiza a busca com os novos dados.
 
-## Fluxos de Exceção
+## Fluxo de Exceção
 
 **E1 - Nenhum usuário encontrado (passo 5)**
-O sistema informa que nenhum usuário corresponde aos critérios e permite uma nova busca (retorna ao passo 2).
 
-**E2 - Campos vazios ou inválidos (passo 3)**
-O gerente de sistema envia a busca sem preencher nenhum campo ou com dados inválidos. O sistema exibe uma mensagem de erro e retorna ao passo 2.
-
-**E3 - Falha na comunicação com o banco de dados (passo 4)**
-O sistema informa o erro e retorna à tela de busca.
-
----
+1. O sistema realiza a busca e não encontra nenhum usuário que corresponda aos critérios informados.
+2. O sistema exibe a mensagem "Nenhum usuário encontrado" e sugere revisar os dados informados.
+3. O gerente de sistema opta por realizar uma nova busca ou por cancelar a operação.
+4. Se optar por nova busca, o sistema retorna ao passo 2 do fluxo principal. Se optar por cancelar, o caso de uso é encerrado sem apresentar dados.
