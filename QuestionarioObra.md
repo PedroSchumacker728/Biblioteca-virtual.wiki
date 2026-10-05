@@ -6,8 +6,8 @@
 |---|---|
 | **Autor** | Gabriel Alonso |
 | **Ator Principal** | Usuário |
-| **Resumo** | Neste caso de uso, o usuário gera, com o auxílio de IA, um questionário sobre uma obra e o responde para testar seu conhecimento. |
-| **Pré-condições** | O usuário está autenticado no sistema e há ao menos uma obra disponível no acervo. |
+| **Resumo** | Neste caso de uso, o usuário gera, com a ajuda de uma IA, um questionário sobre uma obra e o responde para testar seu conhecimento. |
+| **Pré-condições** | O usuário precisa estar autenticado no sistema e precisa ao menos ter consumido uma obra completa . |
 | **Pós-condições** | O questionário foi gerado, respondido pelo usuário e o resultado foi apresentado. |
 
 ---
