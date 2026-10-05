@@ -1,43 +1,42 @@
-# Especificação de Caso de Uso - UC_Buscar - Buscar usuário
+# Especificação de Caso de Uso - UC_SalvarLivro - Salvar livro
 
 ## Código / Nome do Caso de Uso
 
-| **Código / Nome do Caso de Uso** | UC_Buscar - Buscar usuário |
+| **Código / Nome do Caso de Uso** | UC_SalvarLivro - Salvar livro |
 |---|---|
 | **Autor** | Italo Ronsini |
-| **Ator Principal** | Gerente de Sistema |
-| **Resumo** | Neste caso de uso, o gerente de sistema busca um usuário dentro do sistema. |
-| **Pré-condições** | O gerente de sistema está autenticado no sistema e possui ao menos um dado do usuário a ser buscado. |
-| **Pós-condições** | Os dados do usuário foram apresentados ao gerente de sistema. |
+| **Ator Principal** | Usuário |
+| **Resumo** | Neste caso de uso, o usuário salva uma obra em sua lista para ler mais tarde ou para acompanhar uma leitura em andamento. |
+| **Pré-condições** | O usuário está autenticado no sistema e está visualizando uma obra disponível no acervo. |
+| **Pós-condições** | A obra foi salva na lista do usuário com o status escolhido. |
 
 ---
 
 ## Fluxo Principal
 
-| **Gerente de Sistema** | **Sistema** |
+| **Usuário** | **Sistema** |
 |---|---|
-| 1. Solicita a busca de um usuário. | |
-| | 2. Apresenta os campos disponíveis para realizar a busca. |
-| 3. Informa os dados utilizados para localizar o usuário. | |
-| | 4. Realiza a busca pelos dados informados. |
-| | 5. Apresenta os usuários que correspondem aos critérios informados. |
-| 6. Seleciona o usuário que deseja consultar. | |
-| | 7. Apresenta os dados do usuário selecionado. |
+| 1. Seleciona a opção de salvar a obra. | |
+| | 2. Apresenta as opções de status: "Ler mais tarde" e "Lendo". |
+| 3. Escolhe o status desejado. | |
+| | 4. Verifica se a obra já está na lista do usuário. |
+| | 5. Registra a obra na lista do usuário com o status escolhido. |
+| | 6. Exibe uma mensagem informando que a obra foi salva com sucesso. |
 
 ## Fluxo Alternativo
 
-**A1 - Nova busca sem selecionar usuário (passo 6)**
+**A1 - Obra já salva com outro status (passo 4)**
 
-1. O gerente de sistema, ao visualizar a lista de resultados, decide não selecionar nenhum usuário e solicita uma nova busca.
-2. O sistema descarta os resultados anteriores e apresenta novamente os campos disponíveis para a busca.
-3. O gerente de sistema informa novos dados (outro critério ou uma combinação de critérios) para localizar o usuário.
-4. O sistema retorna ao passo 4 do fluxo principal e realiza a busca com os novos dados.
+1. O sistema identifica que a obra já está na lista do usuário com um status diferente do escolhido.
+2. O sistema informa o status atual e pergunta se o usuário deseja alterá-lo.
+3. O usuário confirma a alteração para o novo status.
+4. O sistema atualiza o status da obra e segue para o passo 6 do fluxo principal.
 
 ## Fluxo de Exceção
 
-**E1 - Nenhum usuário encontrado (passo 5)**
+**E1 - Falha ao salvar a obra (passo 5)**
 
-1. O sistema realiza a busca e não encontra nenhum usuário que corresponda aos critérios informados.
-2. O sistema exibe a mensagem "Nenhum usuário encontrado" e sugere revisar os dados informados.
-3. O gerente de sistema opta por realizar uma nova busca ou por cancelar a operação.
-4. Se optar por nova busca, o sistema retorna ao passo 2 do fluxo principal. Se optar por cancelar, o caso de uso é encerrado sem apresentar dados.
+1. O sistema tenta registrar a obra na lista do usuário e ocorre uma falha na gravação.
+2. O sistema exibe uma mensagem informando que não foi possível salvar a obra.
+3. O usuário opta por tentar novamente ou por cancelar a operação.
+4. Se optar por tentar novamente, o sistema retorna ao passo 5 do fluxo principal. Se optar por cancelar, o caso de uso é encerrado sem registrar a obra.
