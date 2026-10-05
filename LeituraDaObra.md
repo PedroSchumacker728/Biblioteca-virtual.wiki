@@ -7,7 +7,7 @@
 | **Autor** | Pedro Schumacker |
 | **Ator Principal** | Usuário |
 | **Resumo** | Neste caso de uso, o usuário lê uma obra digitalizada diretamente no sistema, que registra o progresso da leitura. |
-| **Pré-condições** | O usuário está registrado no sistema e a obra está disponível no acervo com o arquivo digitalizado. |
+| **Pré-condições** | O usuário estar registrado no sistema e a obra está disponível no seu acervo com o arquivo digitalizado. |
 | **Pós-condições** | A obra foi lida pelo usuário e o ponto da leitura foi registrado no histórico do usuário. |
 
 ---
