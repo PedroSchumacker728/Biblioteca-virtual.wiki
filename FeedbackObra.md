@@ -6,8 +6,8 @@
 |---|---|
 | **Autor** | Gustavo Gerez |
 | **Ator Principal** | Usuário |
-| **Resumo** | Neste caso de uso, o usuário registra um comentário sobre uma obra para compartilhar sua opinião. |
-| **Pré-condições** | O usuário está autenticado no sistema e está visualizando uma obra disponível no acervo. |
+| **Resumo** | Neste caso de uso, o usuário registra um comentário com a sua opinião sobre uma obra que ele recem consumiu. |
+| **Pré-condições** | O usuário precisa estar autenticado no sistema e ter finalizado uma obra salva em seu historico. |
 | **Pós-condições** | O feedback foi registrado e associado à obra. |
 
 ---
@@ -40,9 +40,9 @@
 
 **E1 - Comentário vazio ou inválido (passo 4)**
 
-1. O sistema valida o conteúdo e identifica que o comentário está vazio ou ultrapassa o limite de caracteres.
+1. O sistema valida o conteúdo e identifica que o comentário está vazio, ultrapassa o limite de caracteres ou violou as diretrizes humanas do site.
 2. O sistema exibe uma mensagem indicando o problema e mantém o texto já digitado.
 3. O usuário opta por corrigir o comentário ou por cancelar o envio.
-4. Se optar por corrigir, o sistema retorna ao passo 3 do fluxo principal. Se optar por cancelar, o caso de uso é encerrado sem registrar o feedback.
+4. Se optar por corrigir, o sistema retorna ao passo 3 do fluxo principal. Se optar por cancelar, o caso de uso é encerrado sem registrar o feedback da obra.
 
 ---
